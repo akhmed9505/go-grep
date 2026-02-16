@@ -1,0 +1,31 @@
+Hello World
+Bar
+baz
+FOO
+error: something bad
+ok
+1. This is a line
+2. Another line
+3. Match here
+4. And another match
+5. Last line
+Matching at the end
+No match on this one
+UPPERCASE match
+lowercase match
+MixedCase Match
+Match with 123 numbers
+Regex check: [a-z] works?
+Fixed string: . (dot) check
+Invert test: keep me if no match
+Multiple matches: apple apple apple
+Context test block start
+Context line 1
+Context line 2
+Match Target
+Context line 3
+Context line 4
+Context test block end
+Another Match Target far away
+Gap line
+Final line of file

@@ -1,0 +1,13 @@
+3. Match here
+4. And another match
+5. Last line
+Matching at the end
+No match on this one
+UPPERCASE match
+lowercase match
+MixedCase Match
+--
+Fixed string: . (dot) check
+Invert test: keep me if no match
+Multiple matches: apple apple apple
+Context test block start
